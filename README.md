@@ -103,9 +103,9 @@ The files in `CAD/` are identical copies. `CAD/TKL_CASE.f3z` and `CAD/TKL_CASE.s
 - **Pico clearance window:** a 25 × 56.5 mm through-window with 2 mm corner radii, centred at X `389.587`, Y `-90.62`. It leaves about 8.7 mm at the plate's right edge and 4.1 mm at the rear edge, and does not cover the switch cutouts.
 - **Plate export:** `Case_Top.step` now contains one valid solid. The empty export has been replaced in both `CAD/` and `production/`.
 
-![Repaired rear USB opening](images/case_usb_repair.png)
+![Repaired rear USB opening]([images/case_usb_repair.png](https://github.com/ayaskant007/Meridian-87/blob/main/images/case_usb_repair.png))
 
-![Pico clearance window in the plate](images/plate_pico_relief.png)
+![Pico clearance window in the plate](https://github.com/ayaskant007/Meridian-87/blob/main/images/case_usb_repair.png)
 
 ## Assembly
 
