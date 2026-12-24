@@ -107,18 +107,6 @@ The files in `CAD/` are identical copies. `CAD/TKL_CASE.f3z` and `CAD/TKL_CASE.s
 
 ![Pico clearance window in the plate](images/plate_pico_relief.png)
 
-### Repeating the Repairs in Fusion
-
-All coordinates below are in millimetres in the original assembly coordinate system.
-
-1. Open `CAD/TKL_CASE.f3z`. For the USB cut, activate `Case_Bottom` and sketch on the outer rear face at Y `-58.289`.
-2. Draw a 16 × 11 rectangle centred at X `389.587`, Z `13.5`. Add 2 mm corner fillets, then extrude-cut through the wall along Y. A 12 mm cutter depth crosses the wall.
-3. For the Pico relief, activate `Plate_Reference` and sketch on its top face at Z `22.585`.
-4. Draw a 25 × 56.5 rectangle centred at X `389.587`, Y `-90.62`. Add 2 mm corner fillets and cut downward through the full 1.5 mm plate.
-5. Export `Case_Bottom` and the repaired plate separately as STEP, replacing the files in `production/`. Each export must contain exactly one solid.
-
-Before printing, check that your actual USB plug housing passes through the opening, the plate is still 1.5 mm thick, and the Pico does not intersect the plate in an interference check. The case is longer than a typical printer bed and needs a bed at least 400 mm long or a split print.
-
 ## Assembly
 
 1. Solder all 86 `1N4148` diodes on the underside of the PCB. Put the striped cathode toward the square pad, matching the silkscreen, then trim the leads.
