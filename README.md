@@ -30,6 +30,13 @@ Prebuilt firmware is in [production/](production):
 | `meridian87_via.uf2` | Recommended. Remappable in VIA |
 | `meridian87_default.uf2` | Fixed keymap, no VIA |
 
+### Flashing
+
+1. Hold the **BOOTSEL** button on the Pico and plug in the USB cable. A drive called `RPI-RP2` appears.
+2. Drag `production/meridian87_via.uf2` onto it. The Pico reboots as a keyboard.
+
+Once QMK is on the board you can skip the button: hold **Esc** while plugging in, or press **Fn + Esc**.
+
 ### Remapping with VIA
 
 1. Open [usevia.app](https://usevia.app) in Chrome or Edge.
