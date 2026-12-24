@@ -44,6 +44,17 @@ Once QMK is on the board you can skip the button: hold **Esc** while plugging in
 3. In Design, choose **Load Draft Definition** and pick [`FIRMWARE/meridian87_via.json`](FIRMWARE/meridian87_via.json).
 4. Go to Configure and authorize the keyboard.
 
+### Building From Source
+
+1. Copy the `FIRMWARE` folder to `qmk_firmware/keyboards/meridian87`
+2. Build:
+   ```
+   qmk compile -kb meridian87 -km via
+   ```
+   or `-km default` for the fixed keymap. The `.uf2` lands in the `qmk_firmware` folder.
+
+If the knob skips or moves two steps per click, change `"resolution": 4` to `2` in `keyboard.json`. If volume goes the wrong way, swap `pin_a` and `pin_b`.
+
 ### Fn Layer
 
 | Keys | Action |
