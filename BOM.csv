@@ -13,8 +13,8 @@ Keychron Cherry profile double-shot PBT full keycap set - Camel (219 keys),"Keyc
 "Solder wire 60/40, 1.0 mm, 50 g (Noel)",Consumable for ~390 solder joints (skip if you have solder),1,4.01,https://robu.in/product/solder-wire-1-00mm-50gm/,Robu,377.00,Also keeps the Robu order above Rs 999 for free delivery.
 "Flux paste, 10 g (Noel)",Consumable (skip if you have flux),1,0.22,https://robu.in/product/noel-flux-soldering-paste-10g/,Robu,21.00,
 Clear self-adhesive rubber bumper feet (100 pcs),Anti-slip feet under the case (optional),1,1.18,https://www.amazon.in/dp/B0F7FKDTF9,Amazon.in,111.00,Free delivery as listed on 2026-11-10.
-"Case bottom, 3D printed (CAD/Case_Bottom.step)",Case,1,,,Printing Legion,,Not priced (printed by Printing Legion). 400.12 x 150.9 x 36.4 mm; needs a 400 mm bed or a split print. See README for required fixes before printing.
-"Switch plate, 3D printed, 1.5 mm (Plate_Reference body in CAD/TKL_CASE.step)",Holds the switches; sits on the case rim,1,,,Printing Legion,,Not priced (printed by Printing Legion). Must be exactly 1.5 mm thick. Fixed the Case_Top Issue.
+"Case bottom, 3D printed (production/Case_Bottom.step)",Case,1,,,Printing Legion,,Not priced (printed by Printing Legion). Repaired with a 16 x 11 mm rear USB opening. 400.12 x 150.9 x 36.4 mm; needs a 400 mm bed or a split print.
+"Switch plate, 3D printed, 1.5 mm (production/Case_Top.step)",Holds the switches; sits on the case rim,1,,,Printing Legion,,Not priced (printed by Printing Legion). Repaired export with one valid solid and a 25 x 56.5 mm Pico clearance window. Must be exactly 1.5 mm thick. Print this file instead of the old Plate_Reference body in CAD/TKL_CASE.step.
 Double-sided tape (VHB),Holds the plate on the case rim,1,,,Self-sourced,,Not priced (sourced by you).
 "Shipping - Robu, Meckeys, Neomacro",,,0.00,,,0.00,"Robu free above Rs 999 (order is Rs 1,233); Meckeys free shipping; Neomacro free above Rs 1,500."
 Shipping - Credkeys,,,,,,,Calculated at checkout; not included.
